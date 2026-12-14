@@ -1,6 +1,19 @@
 # Ignore the elow Files and Folders
 
-node_modules/
-package-lock.json
-playwright-report/
-test-results/
+# node_modules/
+# package-lock.json
+# playwright-report/
+# test-results/
+
+
+# Node modules
+**/node_modules/
+
+# Package lock files
+**/package-lock.json
+
+# Playwright reports
+**/playwright-report/
+
+# Playwright test results
+**/test-results/
